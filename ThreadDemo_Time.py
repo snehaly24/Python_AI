@@ -15,6 +15,7 @@ def SumOdd(No):
         Sum = Sum + i
 
     print("Sum of Odd Elements: ",Sum)
+    
 def main():
     start_time= time.perf_counter()
     SumEven(900000000)
